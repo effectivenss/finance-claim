@@ -128,14 +128,14 @@
   <caption>독감 진료 항목별 실손 청구 가능 여부</caption>
   <thead><tr><th>항목</th><th>급여 여부</th><th>실손 청구</th><th>비고</th></tr></thead>
   <tbody>
-    <tr><th>진찰료·급여 처방약</th><td>급여</td><td>가능 (기본형)</td><td>같은 날 외래와 약국 조제를 합쳐 통원 1회로 계산(4·5세대)</td></tr>
-    <tr><th>독감 신속항원검사(RAT)</th><td>의원 외래는 원칙적으로 비급여<br><small>응급실·중환자실 등 기준 충족 시 선별급여 50%</small></td><td>비급여 특약 가입 시 가능</td><td>의사가 증상으로 판단해 시행하면 음성이어도 대상. 증상 없는 안심용 검사는 불가</td></tr>
-    <tr><th>PCR 검사</th><td>기관·상황별</td><td>급여·비급여 경로에 따라</td><td>비용이 커서 공제 초과분이 생기기 쉬움</td></tr>
-    <tr><th>먹는 항바이러스제(오셀타미비르, 타미플루 등)</th><td>원칙 급여<br><small>증상 발생 48시간 내 확진 시 등</small></td><td>가능 (기본형)</td><td>유행주의보 기간에는 고위험군이 검사 없이도 급여 처방</td></tr>
-    <tr><th>주사 항바이러스제(페라미비르, 페라미플루 등)</th><td>비급여</td><td>4세대 비급여 특약 경로<br>5세대 특약2 비중증 경로</td><td>[06290] 기타의 화학요법제로 등재 → 주사 제외 문구의 '항생제'에 해당하지 않음</td></tr>
-    <tr><th>치료 목적 급여 수액(탈수 교정 등)</th><td>급여</td><td>가능 (기본형)</td><td>영수증의 '급여' 칸에 찍힌 수액</td></tr>
-    <tr><th>비급여 영양·비타민 수액</th><td>비급여</td><td>5세대 비중증 특약은 보상 제외<br>3·4세대는 주사료 특약 조건부</td><td>치료 목적 입증 + 특약 가입 필요. '기운 회복용' 수액은 거절되기 쉬움</td></tr>
-    <tr><th>독감 예방접종</th><td>—</td><td>불가</td><td>예방 목적 진료는 보상 제외</td></tr>
+    <tr><th>진찰료·급여 처방약</th><td data-label="급여 여부">급여</td><td data-label="실손 청구">가능 (기본형)</td><td data-label="비고">같은 날 외래와 약국 조제를 합쳐 통원 1회로 계산(4·5세대)</td></tr>
+    <tr><th>독감 신속항원검사(RAT)</th><td data-label="급여 여부">의원 외래는 원칙적으로 비급여<br><small>응급실·중환자실 등 기준 충족 시 선별급여 50%</small></td><td data-label="실손 청구">비급여 특약 가입 시 가능</td><td data-label="비고">의사가 증상으로 판단해 시행하면 음성이어도 대상. 증상 없는 안심용 검사는 불가</td></tr>
+    <tr><th>PCR 검사</th><td data-label="급여 여부">기관·상황별</td><td data-label="실손 청구">급여·비급여 경로에 따라</td><td data-label="비고">비용이 커서 공제 초과분이 생기기 쉬움</td></tr>
+    <tr><th>먹는 항바이러스제(오셀타미비르, 타미플루 등)</th><td data-label="급여 여부">원칙 급여<br><small>증상 발생 48시간 내 확진 시 등</small></td><td data-label="실손 청구">가능 (기본형)</td><td data-label="비고">유행주의보 기간에는 고위험군이 검사 없이도 급여 처방</td></tr>
+    <tr><th>주사 항바이러스제(페라미비르, 페라미플루 등)</th><td data-label="급여 여부">비급여</td><td data-label="실손 청구">4세대 비급여 특약 경로<br>5세대 특약2 비중증 경로</td><td data-label="비고">[06290] 기타의 화학요법제로 등재 → 주사 제외 문구의 '항생제'에 해당하지 않음</td></tr>
+    <tr><th>치료 목적 급여 수액(탈수 교정 등)</th><td data-label="급여 여부">급여</td><td data-label="실손 청구">가능 (기본형)</td><td data-label="비고">영수증의 '급여' 칸에 찍힌 수액</td></tr>
+    <tr><th>비급여 영양·비타민 수액</th><td data-label="급여 여부">비급여</td><td data-label="실손 청구">5세대 비중증 특약은 보상 제외<br>3·4세대는 주사료 특약 조건부</td><td data-label="비고">치료 목적 입증 + 특약 가입 필요. '기운 회복용' 수액은 거절되기 쉬움</td></tr>
+    <tr><th>독감 예방접종</th><td data-label="급여 여부">—</td><td data-label="실손 청구">불가</td><td data-label="비고">예방 목적 진료는 보상 제외</td></tr>
   </tbody>
 </table>
 </div>
@@ -150,9 +150,9 @@
   <caption>실손의료보험 세대별 통원 공제 구조</caption>
   <thead><tr><th>세대(가입 시기)</th><th>급여(기본형) 공제</th><th>비급여 검사 공제</th><th>비급여 주사(수액) 처리</th></tr></thead>
   <tbody>
-    <tr><th>3세대(2017.4~2021.6)</th><td>외래 Max[1만/1.5만/2만 원, 급여 10%+비급여 20%]<br>약국 Max[8,000원, 10%]</td><td>기본형 비급여 20% 합산</td><td>비급여 주사료 특약 가입 시 Max[2만 원, 30%] · 연 250만 원·50회<br>미가입 시 0원</td></tr>
-    <tr><th>4세대(2021.7~2026.5.5)</th><td>외래+약국 합산 Max[병의원 1만 원·종합·상급 2만 원, 20%]</td><td>비급여 특약 가입 시 Max[3만 원, 30%]<br>미가입 시 0원</td><td>비급여 특약 내 주사료 별도 Max[3만 원, 30%] · 연 250만 원·50회</td></tr>
-    <tr><th>5세대(2026.5.6~)</th><td>건강보험 본인부담률(의원 30%·병원 40%·종합 50%·상급 60%)과 20% 중 큰 값, 정액(1만/2만 원) 중 큰 값</td><td>특약2(비중증) 가입 시 Max[5만 원, 50%]<br>주계약 단독이면 0원</td><td>비중증 특약은 항암제·항생제·희귀의약품을 제외한 주사치료 비용 보상 제외<br>→ 비급여 수액은 0원</td></tr>
+    <tr><th>3세대(2017.4~2021.6)</th><td data-label="급여(기본형) 공제">외래 Max[1만/1.5만/2만 원, 급여 10%+비급여 20%]<br>약국 Max[8,000원, 10%]</td><td data-label="비급여 검사 공제">기본형 비급여 20% 합산</td><td data-label="비급여 주사(수액) 처리">비급여 주사료 특약 가입 시 Max[2만 원, 30%] · 연 250만 원·50회<br>미가입 시 0원</td></tr>
+    <tr><th>4세대(2021.7~2026.5.5)</th><td data-label="급여(기본형) 공제">외래+약국 합산 Max[병의원 1만 원·종합·상급 2만 원, 20%]</td><td data-label="비급여 검사 공제">비급여 특약 가입 시 Max[3만 원, 30%]<br>미가입 시 0원</td><td data-label="비급여 주사(수액) 처리">비급여 특약 내 주사료 별도 Max[3만 원, 30%] · 연 250만 원·50회</td></tr>
+    <tr><th>5세대(2026.5.6~)</th><td data-label="급여(기본형) 공제">건강보험 본인부담률(의원 30%·병원 40%·종합 50%·상급 60%)과 20% 중 큰 값, 정액(1만/2만 원) 중 큰 값</td><td data-label="비급여 검사 공제">특약2(비중증) 가입 시 Max[5만 원, 50%]<br>주계약 단독이면 0원</td><td data-label="비급여 주사(수액) 처리">비중증 특약은 항암제·항생제·희귀의약품을 제외한 주사치료 비용 보상 제외<br>→ 비급여 수액은 0원</td></tr>
   </tbody>
 </table>
 </div>
@@ -177,10 +177,10 @@
   <caption>예시: 의원 통원 1회 (진찰료+검사+약값)</caption>
   <thead><tr><th>항목</th><th>구분</th><th class="num">본인부담</th></tr></thead>
   <tbody>
-    <tr><td>진찰료</td><td>급여</td><td class="num">5,650원</td></tr>
-    <tr><td>신속항원검사</td><td>비급여</td><td class="num">30,000원</td></tr>
-    <tr><td>약국 약값(5일)</td><td>급여</td><td class="num">6,000원</td></tr>
-    <tr><th>합계</th><td></td><td class="num">약 41,650원</td></tr>
+    <tr><td data-label="항목">진찰료</td><td data-label="구분">급여</td><td class="num" data-label="본인부담">5,650원</td></tr>
+    <tr><td data-label="항목">신속항원검사</td><td data-label="구분">비급여</td><td class="num" data-label="본인부담">30,000원</td></tr>
+    <tr><td data-label="항목">약국 약값(5일)</td><td data-label="구분">급여</td><td class="num" data-label="본인부담">6,000원</td></tr>
+    <tr><th>합계</th><td data-label="구분" class="is-empty"></td><td class="num" data-label="본인부담">약 41,650원</td></tr>
   </tbody>
 </table>
 </div>
@@ -193,9 +193,9 @@
   <caption>5세대 비중증 특약 — 비급여 의료비별 환급액 예시</caption>
   <thead><tr><th class="num">비급여 금액</th><th class="num">50%</th><th class="num">적용 공제</th><th class="num">받는 금액</th></tr></thead>
   <tbody>
-    <tr><td class="num">4만 원</td><td class="num">2만 원</td><td class="num">5만 원</td><td class="num">0원</td></tr>
-    <tr><td class="num">8만 원</td><td class="num">4만 원</td><td class="num">5만 원</td><td class="num">3만 원</td></tr>
-    <tr><td class="num">12만 원</td><td class="num">6만 원</td><td class="num">6만 원</td><td class="num">6만 원</td></tr>
+    <tr><td class="num" data-label="비급여 금액">4만 원</td><td class="num" data-label="50%">2만 원</td><td class="num" data-label="적용 공제">5만 원</td><td class="num" data-label="받는 금액">0원</td></tr>
+    <tr><td class="num" data-label="비급여 금액">8만 원</td><td class="num" data-label="50%">4만 원</td><td class="num" data-label="적용 공제">5만 원</td><td class="num" data-label="받는 금액">3만 원</td></tr>
+    <tr><td class="num" data-label="비급여 금액">12만 원</td><td class="num" data-label="50%">6만 원</td><td class="num" data-label="적용 공제">6만 원</td><td class="num" data-label="받는 금액">6만 원</td></tr>
   </tbody>
 </table>
 </div>
@@ -216,9 +216,9 @@
   <caption>통원 의료비 금액별 필요 서류(표준안)</caption>
   <thead><tr><th>통원 의료비</th><th>필요 서류</th></tr></thead>
   <tbody>
-    <tr><th>3만 원 이하</th><td>보험금 청구서 + 병원 영수증 (진단명 기재). 단 산부인과·항문외과·비뇨기과·피부과는 제외</td></tr>
-    <tr><th>3만 원 초과 ~ 10만 원 이하</th><td>위 서류 + 질병분류기호가 기재된 처방전</td></tr>
-    <tr><th>10만 원 초과</th><td>위 서류 + 추가 증빙(진단서, 통원확인서, 진료확인서, 소견서, 진료차트 등)</td></tr>
+    <tr><th>3만 원 이하</th><td data-label="필요 서류">보험금 청구서 + 병원 영수증 (진단명 기재). 단 산부인과·항문외과·비뇨기과·피부과는 제외</td></tr>
+    <tr><th>3만 원 초과 ~ 10만 원 이하</th><td data-label="필요 서류">위 서류 + 질병분류기호가 기재된 처방전</td></tr>
+    <tr><th>10만 원 초과</th><td data-label="필요 서류">위 서류 + 추가 증빙(진단서, 통원확인서, 진료확인서, 소견서, 진료차트 등)</td></tr>
   </tbody>
 </table>
 </div>
