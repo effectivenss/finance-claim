@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>연금저축·IRP 세액공제 환급액 계산기 (2026년 귀속) | 클레임체크</title>
+  <meta name="description" content="총급여 구간과 연금저축·IRP 납입액, ISA 만기 전환액을 넣으면 인정 공제대상 금액, 예상 환급세액, 남은 한도, 연말까지 추가 납입 시 절세액을 바로 계산합니다. 2026년 귀속 기준.">
+  <meta name="author" content="클레임체크 편집부">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://effectivenss.github.io/finance-claim/calculators/pension-irp-calc.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="클레임체크">
+  <meta property="og:title" content="연금저축·IRP 세액공제 환급액 계산기 (2026년 귀속) | 클레임체크">
+  <meta property="og:description" content="연금저축·IRP 납입액과 ISA 만기 전환액을 넣으면 예상 환급세액과 남은 한도, 추가 납입 시 절세액을 바로 계산합니다.">
+  <meta property="og:url" content="https://effectivenss.github.io/finance-claim/calculators/pension-irp-calc.html">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="theme-color" content="#1b3a5c">
+  <meta name="google-site-verification" content="13_F6ZP65KHxooLpG4L6LARoBh_chVT1f3G2mFMMhLw" />
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="page-calc">
+<a class="skip-link" href="#content">본문으로 건너뛰기</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">클</span>
+      <span class="brand-text"><strong>클레임체크</strong><small>실비·보험청구, 미환급금, 카드·절세 금융 가이드</small></span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html">홈</a>
+      <a href="../index.html#categories">카테고리</a>
+      <a href="pension-irp-calc.html" aria-current="page">계산기</a>
+      <a href="../about.html">소개</a>
+      <a class="nav-contact" href="../contact.html">광고·제휴 문의</a>
+    </nav>
+  </div>
+</header>
+<main id="content">
+  <section class="calc-hero">
+    <div class="container calc-hero-inner">
+      <span class="eyebrow">계산기 · 연금저축 · IRP · ISA</span>
+      <h1>연금저축·IRP 세액공제 환급액 계산기</h1>
+      <p class="lead">올해 연금저축과 IRP에 넣은 금액을 입력하면 인정 공제대상 금액과 예상 환급세액, 남은 한도, 연말까지 더 넣었을 때의 절세액을 바로 계산합니다. 2026년 귀속(납입 마감 12월 31일) 기준입니다.</p>
+    </div>
+  </section>
+
+  <div class="container calc-wrap">
+    <div class="calc-shell">
+      <nav class="breadcrumb" aria-label="위치 경로">
+        <a href="../index.html">홈</a>
+        <span aria-hidden="true">›</span>
+        <span aria-current="page">계산기 · 연금저축·IRP 세액공제</span>
+      </nav>
+
+      <div class="calc-grid">
+        <div class="calc-card">
+          <h2>납입액 입력 (2026년 귀속)</h2>
+          <p class="calc-sub">2026년 1월 1일~12월 31일 사이에 연금계좌에 넣은 돈이 기준입니다. 여러 금융사에 계좌가 있으면 전부 합쳐 입력하세요.</p>
+
+          <div class="field">
+            <span class="label" id="p-rate-label">총급여 구간 (공제율 · 지방소득세 포함)</span>
+            <div class="seg" role="group" aria-labelledby="p-rate-label">
+              <button type="button" data-rate="0.165" aria-pressed="true">5,500만 원 이하 · 16.5%</button>
+              <button type="button" data-rate="0.132" aria-pressed="false">5,500만 원 초과 · 13.2%</button>
+            </div>
+            <p class="hint">근로소득만 있다면 총급여 5,500만 원 이하 16.5%, 초과 13.2%입니다. 사업소득 등이 있으면 종합소득금액 4,500만 원이 기준입니다.</p>
+          </div>
+
+          <div class="field">
+            <label for="p-pension">연금저축 납입액 (원)</label>
+            <input id="p-pension" type="number" inputmode="numeric" min="0" step="100000" value="2400000">
+            <p class="hint">연금저축보험·펀드·신탁 합계. 공제 한도는 600만 원까지입니다.</p>
+          </div>
+
+          <div class="field">
+            <label for="p-irp">IRP·DC형 퇴직연금 본인 추가납입액 (원)</label>
+            <input id="p-irp" type="number" inputmode="numeric" min="0" step="100000" value="0">
+            <p class="hint">회사가 넣어 준 DC형 사용자부담금, IRP로 받은 퇴직금, 다른 연금계좌에서 옮겨온 돈은 빼고 봅니다.</p>
+          </div>
+
+          <div class="field">
+            <label for="p-isa">ISA 만기 전환액 (원) — 선택</label>
+            <input id="p-isa" type="number" inputmode="numeric" min="0" step="1000000" value="0">
+            <p class="hint">ISA 만기일부터 60일 이내 연금저축·IRP로 옮긴 금액. 전환액의 10%, 최대 300만 원이 추가 세액공제 한도로 인정됩니다.</p>
+          </div>
+
+          <div class="calc-alert" id="p-alert" hidden></div>
+          <p class="hint">한도는 계좌가 아니라 사람 기준입니다. 연금저축 600만 원을 먼저 채우고, 남은 300만 원을 IRP에 넣는 조합이 많이 쓰입니다.</p>
+        </div>
+
+        <aside class="calc-result" aria-live="polite">
+          <p class="res-kicker">예상 환급세액 (세액공제)</p>
+          <p class="res-main" id="p-out-refund">396,000원</p>
+          <p class="res-note" id="p-out-note">공제대상 2,400,000원 × 16.5%</p>
+
+          <ul class="res-list">
+            <li class="res-row"><span class="k">인정 공제대상 금액</span><span class="v" id="p-out-credited">2,400,000원</span></li>
+            <li class="res-row"><span class="k">ㄴ 연금저축 인정</span><span class="v" id="p-out-pension">2,400,000원</span></li>
+            <li class="res-row"><span class="k">ㄴ IRP·DC 본인 추가납입 인정</span><span class="v" id="p-out-irp">0원</span></li>
+            <li class="res-row"><span class="k">ㄴ ISA 전환 추가 한도 인정</span><span class="v" id="p-out-isa">0원</span></li>
+            <li class="res-row"><span class="k">남은 기본 한도 (900만 원)</span><span class="v" id="p-out-rembase">6,600,000원</span></li>
+            <li class="res-row"><span class="k">남은 ISA 추가 한도</span><span class="v" id="p-out-remisa">0원</span></li>
+            <li class="res-row is-total"><span class="k">연말까지 추가 납입 시 절세액</span><span class="v" id="p-out-extra">1,089,000원</span></li>
+          </ul>
+
+          <div class="bar-chart">
+            <div class="bar-row">
+              <div class="bar-top"><strong>기본 한도 사용</strong><span id="p-bar-base-txt">2,400,000 / 9,000,000원</span></div>
+              <div class="bar-track"><div class="bar-fill" id="p-bar-base" style="width:26.7%"></div></div>
+            </div>
+            <div class="bar-row" id="p-bar-isa-row" hidden>
+              <div class="bar-top"><strong>ISA 추가 한도 사용</strong><span id="p-bar-isa-txt">0 / 0원</span></div>
+              <div class="bar-track"><div class="bar-fill b" id="p-bar-isa" style="width:0%"></div></div>
+            </div>
+          </div>
+
+          <p class="res-note">세액공제는 내야 할 세금(산출세액)에서 빼는 방식입니다. 낼 세금보다 공제액이 크면 넘는 부분은 돌려받지 못합니다.</p>
+        </aside>
+      </div>
+
+      <p class="calc-disclaimer">모의 계산 참고용이며 실제 세액·위약금·수당은 기관·약관·개별 조건에 따라 달라질 수 있습니다. 공제율과 한도는 소득·다른 공제·세법 개정에 따라 달라질 수 있으니, 연말정산 전에 국세청 안내와 금융사 납입 확인서를 함께 확인하세요.</p>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <strong>클레임체크</strong>
+      <p>보험금 청구와 미환급금, 카드·절세 정보를 다루는 온라인 매거진.</p>
+    </div>
+    <nav aria-label="사이트 안내">
+      <a href="pension-irp-calc.html">계산기</a>
+      <a href="../about.html">사이트 소개</a>
+      <a href="../contact.html">광고·제휴 문의</a>
+      <a href="../privacy.html">개인정보·쿠키 처리방침</a>
+      <a href="../sitemap.xml">사이트맵</a>
+    </nav>
+    <p class="footer-contact">광고·제휴 문의: <a href="mailto:effective0209@gmail.com">effective0209@gmail.com</a></p>
+    <p class="footer-disclosure">이 사이트는 제휴 링크 및 광고(Google AdSense 등)를 통해 수수료를 받을 수 있으며, 해당 수익은 콘텐츠 제작과 운영에 사용됩니다. 제휴 링크를 이용하면 제휴사가 쿠키를 사용할 수 있습니다. © 2026 클레임체크. All rights reserved.</p>
+    <p class="footer-disclaimer">본 사이트의 콘텐츠는 일반적인 정보 제공을 목적으로 하며 법률·세무·의료·보험·투자 자문이 아닙니다. 보험 약관·제도는 변경될 수 있으니 최종 내용은 공식 안내를 확인하시기 바랍니다.</p>
+  </div>
+</footer>
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var num = function (el) { var v = parseFloat(el.value); return isFinite(v) ? v : 0; };
+  var won = function (n) { return Math.round(n).toLocaleString('ko-KR') + '원'; };
+
+  var PENSION_CAP = 6000000;   /* 연금저축 단독 한도 */
+  var BASIC_CAP = 9000000;     /* 연금저축 + IRP 합산 한도 */
+  var ISA_RATE = 0.10;         /* ISA 만기 전환액의 10% */
+  var ISA_CAP = 3000000;       /* 추가 한도 최대 300만 원 */
+
+  var rate = 0.165;
+  var rateBtns = Array.prototype.slice.call(document.querySelectorAll('[data-rate]'));
+  var pensionEl = $('p-pension'), irpEl = $('p-irp'), isaEl = $('p-isa');
+
+  function calc() {
+    var pension = Math.max(0, num(pensionEl));
+    var irp = Math.max(0, num(irpEl));
+    var isa = Math.max(0, num(isaEl));
+
+    var pensionCredit = Math.min(pension, PENSION_CAP);
+    var isaExtra = Math.min(Math.round(isa * ISA_RATE), ISA_CAP);
+    var totalCap = BASIC_CAP + isaExtra;
+
+    var irpBasic = Math.min(irp, Math.max(0, BASIC_CAP - pensionCredit));
+    var irpIsa = Math.min(Math.max(0, irp - irpBasic), isaExtra);
+
+    var credited = pensionCredit + irpBasic + irpIsa;
+    var remBasic = BASIC_CAP - (pensionCredit + irpBasic);
+    var remIsa = isaExtra - irpIsa;
+    var remaining = remBasic + remIsa;
+
+    var refund = Math.round(credited * rate);
+    var extraRefund = Math.round(remaining * rate);
+    var rateLabel = (Math.round(rate * 1000) / 10) + '%';
+
+    $('p-out-refund').textContent = won(refund);
+    $('p-out-note').textContent = '공제대상 ' + won(credited) + ' × ' + rateLabel + ' (지방소득세 포함)';
+    $('p-out-credited').textContent = won(credited);
+    $('p-out-pension').textContent = won(pensionCredit);
+    $('p-out-irp').textContent = won(irpBasic + irpIsa);
+    $('p-out-isa').textContent = won(irpIsa);
+    $('p-out-rembase').textContent = won(remBasic);
+    $('p-out-remisa').textContent = won(remIsa);
+    $('p-out-extra').textContent = won(extraRefund);
+
+    var usedBasic = pensionCredit + irpBasic;
+    $('p-bar-base').style.width = Math.min(100, usedBasic / BASIC_CAP * 100) + '%';
+    $('p-bar-base-txt').textContent = Math.round(usedBasic).toLocaleString('ko-KR') + ' / ' + BASIC_CAP.toLocaleString('ko-KR') + '원';
+
+    var isaRow = $('p-bar-isa-row');
+    if (isaExtra > 0) {
+      isaRow.hidden = false;
+      $('p-bar-isa').style.width = Math.min(100, irpIsa / isaExtra * 100) + '%';
+      $('p-bar-isa-txt').textContent = Math.round(irpIsa).toLocaleString('ko-KR') + ' / ' + isaExtra.toLocaleString('ko-KR') + '원';
+    } else {
+      isaRow.hidden = true;
+    }
+
+    var msgs = [];
+    if (pension > PENSION_CAP) {
+      msgs.push('연금저축은 600만 원까지만 공제 대상입니다. 초과한 ' + won(pension - PENSION_CAP) + '은 올해 세액공제에서 빠지고 IRP 한도로 옮겨 쓸 수 없습니다.');
+    }
+    var over = pensionCredit + irp - totalCap;
+    if (over > 0) {
+      msgs.push('세액공제 한도를 ' + won(over) + ' 넘겨 납입했습니다. 초과분은 올해 세액공제 대상에서 빠집니다.');
+    }
+    var alertEl = $('p-alert');
+    if (msgs.length) {
+      alertEl.hidden = false;
+      alertEl.textContent = msgs.join(' ');
+    } else {
+      alertEl.hidden = true;
+    }
+  }
+
+  rateBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      rate = parseFloat(btn.getAttribute('data-rate')) || 0.165;
+      rateBtns.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      calc();
+    });
+  });
+  [pensionEl, irpEl, isaEl].forEach(function (el) { el.addEventListener('input', calc); });
+  calc();
+})();
+</script>
+</body>
+</html>
