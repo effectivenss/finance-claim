@@ -178,7 +178,7 @@
       </div>
       <div class="calc-group">
         <p class="calc-group-title"><span class="tag">2</span>공제율이 높은 곳 (카드 종류와 상관없이)</p>
-        <div class="field-row three">
+        <div class="field-row">
           <div class="field">
             <label for="cc-market">전통시장 (원)</label>
             <input id="cc-market" type="number" inputmode="numeric" min="0" step="100000" value="1000000">
@@ -187,10 +187,10 @@
             <label for="cc-transit">대중교통 (원)</label>
             <input id="cc-transit" type="number" inputmode="numeric" min="0" step="100000" value="1000000">
           </div>
-          <div class="field">
-            <label for="cc-culture">문화체육 (원)</label>
-            <input id="cc-culture" type="number" inputmode="numeric" min="0" step="100000" value="500000">
-          </div>
+        </div>
+        <div class="field">
+          <label for="cc-culture">문화체육 (원) — 도서·공연·영화·수영장·체력단련장</label>
+          <input id="cc-culture" type="number" inputmode="numeric" min="0" step="100000" value="500000">
         </div>
       </div>
       <div class="calc-alert" id="cc-alert" hidden></div>
